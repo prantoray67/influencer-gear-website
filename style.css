@@ -1,0 +1,218 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    /* border: 2px solid navajowhite; */
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+   justify-content: space-between; 
+   margin: 0 auto;
+   margin-top: 87px;
+   margin-bottom: 50px;
+}
+nav h2{
+    font-size: 24px;
+    max-width: 243px;
+    color: #3A3A3A;
+}
+nav .menu{
+    display: flex;
+    list-style-type: none;
+    align-items: center;
+    gap: 34px;
+    font-size: bold;
+    color: blueviolet;
+}
+.banner{
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    width: 1188px; height: 475px;
+    align-items: center;
+    background-image: url(images/Circle\ design.svg);
+   background-repeat: no-repeat;
+    background-position: right;
+}
+.banner-info{
+   width: 582px;
+   height: 270px;
+   margin-right: 133px;
+   
+}
+.banner-info h1{
+    font-size: 52px;
+    line-height: 70px;
+    font-weight: bold;
+    color: #3A3A3A;
+} 
+.banner-info p{
+    font-weight: 16px;
+    width: 505px;
+    height: 60.9px;
+    color: #3A3A3A;
+    margin-top: 16px;
+}
+.banner-info .btn{
+   
+    padding: 8px 24px;
+    border: none;
+    border-radius: 30px;
+    background-color: #E02C6D;
+    color: #FFFFFF;
+    margin-top: 16.1px;
+    cursor: pointer;
+}
+.banner-info .btn:hover{
+    background-color: #680c2c;
+}
+.images img{
+    max-width: 440px;
+}
+.container{
+    max-width: 1110px;
+    margin: 0 auto;
+    margin-top: 70px;
+    margin-bottom: 100px;
+}
+.container-box{
+    max-width: 1110px;
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+}
+.popular{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.section-title{
+    text-align: center;
+    color: #3A3A3A;
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+.card-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+.card{
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 20px#31101c;
+}
+.card img{
+    width: 100%;
+    margin-bottom: 16px;
+}
+.product-title{
+    font-size: 28px;
+    color: #18191F;
+    margin-bottom: 6px;
+}
+.price{
+    font-size: 24px;
+    color: #000000;
+    margin-bottom: 14px;
+}
+.rating{
+    color: #FB8200;
+    margin-bottom: 8px;
+}
+.rating span{
+    color: #5E6366;
+    margin-left: 8px;
+    font-weight: bold;
+}
+.desc{
+    color: #787885;
+    font-size: 14px;
+}
+.see-more{
+    justify-content: flex-end;
+    display: flex;
+    align-items: center;
+    margin-top: 50px;
+    color: #FB8200;
+    font-weight: 800;
+}
+.see-more i{
+    margin-left: 8px;
+}
+.products-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    margin: 0 auto;
+    margin-top: 100px ;
+    max-width: 1110px;
+}
+.one-place-info{
+    max-width: 610px;
+    /* border: 2px solid yellow; */
+}
+.one-place-title{
+    color: #0A0826;
+    font-weight: bold;
+    font-size: 38px;
+    margin-bottom: 16px;
+}
+.one-place-text{
+    max-width: 501px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #6C6C6C;
+    line-height: 28px;
+    margin-bottom: 16px;
+}
+#join-btn{
+    background-color: #E02C6D;
+    color: #FFFFFF;
+    width: ;
+    padding: 10px 24px;
+    border-radius: 30px;
+}
+#join-btn i{
+    margin-left: 8px;
+}
+footer{
+    max-width: 1400px;
+    margin: 0 auto;
+    align-items: center;
+    background-color: #0A0826;
+    text-align: center;
+}
+.footer-container{
+    color: #ffffff;
+    margin-top: 30px;
+    padding: 80px 20px;
+}
+.footer-container h3{
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+.footer-container p{
+    font-size: 14px;
+    color: #D9DBE1;
+    margin-bottom: 8px;
+}
+
+
+.socails{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+   margin-top: 20px;
+    gap: 30px;
+}
+.socails a{
+    text-decoration: none;
+    max-width: 36px;
+    color: #b60747;
+}
